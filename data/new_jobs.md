@@ -1,4 +1,4 @@
-### 27 new position(s) found — 2026-12-08
+### 29 new position(s) found — 2026-12-09
 
 
 #### Outpatient PET/CT (2)
@@ -8,18 +8,14 @@
 - **[PET​/CT Technologist Float](https://www.learn4good.com/jobs/anaheim/california/healthcare/5702519999/e/)** — Akumin  
   Anaheim, California · `PET` · score 93
 
-#### Outpatient Nuclear Med (4)
+#### Outpatient Nuclear Med (2)
 
-- **[Lead Nuclear Medicine Technologist](https://jobs.stevenagefc.com/jobs/lead-nuclear-medicine-technologist-corona-california/3102205050-2/)** — Providence  
+- **[Lead Nuclear Medicine Technologist](https://jobs.stevenagefc.com/jobs/lead-nuclear-medicine-technologist-corona-california/3110090128-2/)** — Providence  
   Corona, California · `good-schedule` · score 80
-- **[Nuclear Med Technologist](https://nursingjobs.vitalhiremed.com/joblistingpage/mbzvdae1tai2-7b9d1922ceac8-97374-6a64-ab3d83fb1a)** — PIH Health  
-  Irvine, California · score 75
-- **[Nuclear Med Technologist](https://nursingjobs.vitalhiremed.com/joblistingpage/mdcua7h1q93l-b12-683c2759acbdf278ed3-c33c0c-0737)** — PIH Health  
-  Cypress, California · score 75
 - **[Nuclear Medicine Technologist I: Nuclear Medicine](https://www.monster.com/job-openings/nuclear-medicine-technologist-i-nuclear-medicine-newport-beach-ca--6cc68a3e-af01-4d0d-aadf-971d9249c902)** — Hoag Hospital Foundation  
   Newport Beach, California · score 68
 
-#### Hospital / Other (19)
+#### Hospital / Other (23)
 
 - **[Nuclear Medicine & PET Technologist](https://www.learn4good.com/jobs/anaheim/california/healthcare/5697906938/e/)** — RadNet San Fernando Valley  
   Anaheim, California · `PET` · score 80
@@ -27,8 +23,10 @@
   Anaheim, California · `PET` · score 80
 - **[Nuclear Medicine Technologist-; Pet​/Ct) Balance](https://www.learn4good.com/jobs/anaheim/california/healthcare/5706340909/e/)** — Shared Imaging LLC  
   Anaheim, California · `PET` · score 80
-- **[Nuclear Medicine and PET CT Tech](https://www.learn4good.com/jobs/irvine/california/healthcare/5704678158/e/)** — Intermountain Healthcare Inc.  
-  Irvine, California · `PET` · score 80
+- **[Nuclear Medicine and PET CT Tech](https://www.learn4good.com/jobs/santa-ana/california/healthcare/5704678160/e/)** — Intermountain Healthcare Inc.  
+  Santa Ana, California · `PET` · score 80
+- **[Nuclear Medicine PET Technologist - Sign-On Bonus](https://bebee.com/us/jobs/nuclear-medicine-pet-technologist-sign-on-bonus-radnet-santa-ana--lensa-7428_35454047f057f5b18e1229f7d543a99df4d907c6e9bb13111e700a071c987079)** — RadNet  
+  Santa Ana, California · `PET` · score 80
 - **[PET & Nuclear Medicine Technologist — Patient Care & Growth](https://www.learn4good.com/jobs/anaheim/california/healthcare/5697867149/e/)** — RadNet, Inc.  
   Anaheim, California · `PET` · score 80
 - **[Nuclear Medicine Technologist I/II – Oncology Imaging](https://www.jobleads.com/us/job/nuclear-medicine-technologist-i-ii-oncology-imaging--corona--e86f755620491a12b4f290b92cb1694d3)** — City of Hope  
@@ -37,14 +35,16 @@
   Murrieta, California · `PET` · score 73
 - **[Nuclear Medicine Technologist: Theranostics & PET/CT](https://www.jobleads.com/us/job/nuclear-medicine-technologist-theranostics-pet-ct--corona--e5cf5d422e87e3ddc1568e30be8164228)** — Mobile  
   Corona, California · `PET` `theranostics` · score 73
+- **[Nuclear Medicine Technologist - Pet Scan](https://www.learn4good.com/jobs/anaheim/california/healthcare/5702620286/e/)** — UCI group  
+  Anaheim, California · `PET` `SPECT` · score 66
+- **[Senior Nuclear Medicine Technologist](https://www.monster.com/job-openings/senior-nuclear-medicine-technologist-huntington-beach-ca--196eeec4-8a7f-44df-8011-c4b654a833bd)** — Providence  
+  Huntington Beach, California · `good-schedule` · score 60
 - **[Nuclear Medicine Technologist , Day Shift](https://www.learn4good.com/jobs/santa-ana/california/healthcare/5697922234/e/)** — Adventist Health  
   Santa Ana, California · `good-schedule` · score 60
 - **[PET​/CT Nuclear Medicine Technologist; On-Call](https://www.learn4good.com/jobs/orange/california/healthcare/5696412168/e/)** — UCI group  
   Orange, California · `PET` `SPECT` · score 60
 - **[Senior Nuclear Medicine Technologist](https://jobs.stevenagefc.com/jobs/senior-nuclear-medicine-technologist-corona-california/3104198353-2/)** — Providence  
   Corona, California · `good-schedule` · score 60
-- **[Nuclear Medicine Technologist - Pet Scan](https://www.learn4good.com/jobs/riverside/california/healthcare/5702620287/e/)** — UCI group  
-  Riverside, California · `PET` `SPECT` · score 59
 - **[Nuclear Medicine Technologist](https://jobs.fox8.com/jobs/nuclear-medicine-technologist-tustin-california/3103720018-2/)** — Providence  
   Tustin, California · score 55
 - **[Part-Time Nuclear Medicine Technologist | Imaging Expert](https://www.jobleads.com/us/job/part-time-nuclear-medicine-technologist-imaging-expert--corona--eaaf7111b28763fd5b57ce4a124bed909)** — UHS  
@@ -57,8 +57,12 @@
   Fountain Valley, California · `per-diem` · score 47
 - **[Nuclear Medicine Technologist — Per Diem Imaging Specialist](https://www.jobleads.com/us/job/nuclear-medicine-technologist-per-diem-imaging-specialist--anaheim--e02954baabc0e66adb1ea7f74df2a292f)** — Prime Healthcare Services  
   Anaheim, California · `per-diem` · score 47
+- **[Nuclear Med Tech - Varied Shift](https://bebee.com/us/jobs/nuclear-med-tech-varied-shift-uci-group-irvine--lensa-7428_def5c183c67d0302b24abff10a95f2110c74d37ccdbdc91774f6252a0f8e7abb)** — UCI group  
+  Irvine, California · `SPECT` · score 41
 - **[Nuclear Medicine Technologist - Nuclear Medicine OP - Orange - FT - Day](https://main.hercjobs.org/jobs/22772225/nuclear-medicine-technologist-nuclear-medicine-op-orange-ft-day)** — University of California Irvine  
   Orange, California · `SPECT` · score 35
+- **[Nuclear Medicine Technologist - Per Diem](https://jobs.uhsinc.com/careers-home/jobs/396415?lang=en-us)** — UHS (Corona Regional et al.)  
+  MURRIETA, California · `per-diem` `hospital` · score 15
 
 #### Travel / Contract (2)
 
@@ -67,7 +71,7 @@
 - **[Travel Nuclear Medicine Tech - Make $3,164 - $3,357/week](https://www.linkedin.com/jobs/view/travel-nuclear-medicine-tech-make-%243-164-%243-357-week-at-aya-healthcare-4495257117)** — Aya Healthcare  
   Colton, California · score 34
 
-**Still open (not new, still apply-able):** 73 permanent (8 outpatient PET/CT) · 40 travel — see the dashboard.
+**Still open (not new, still apply-able):** 84 permanent (9 outpatient PET/CT) · 58 travel — see the dashboard.
 
 > ⚠️ **Coverage gap:** jooble, usajobs are switched off (no API key configured), so postings that only appear on Indeed/Google Jobs — e.g. small doctor-office jobs — are NOT being scanned. Fix: README → 'add 2 free API keys'.
 
