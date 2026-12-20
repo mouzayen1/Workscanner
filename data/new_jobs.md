@@ -1,4 +1,4 @@
-### 23 new position(s) found — 2026-12-20
+### 20 new position(s) found — 2026-12-20
 
 
 #### Outpatient PET/CT (1)
@@ -11,7 +11,7 @@
 - **[Nuclear Med Technologist, Full Time, 32 Hours, Days](https://oncologyvoicenetwork.com/jobs/nuclear-med-technologist-full-time-32-hours-days-23)** — PIH Health  
   Orange, California · score 75
 
-#### Hospital / Other (19)
+#### Hospital / Other (15)
 
 - **[Nuclear Medicine & PET Technologist](https://www.learn4good.com/jobs/santa-ana/california/healthcare/5706517948/e/)** — RadNet, Inc.  
   Santa Ana, California · `PET` · score 80
@@ -25,23 +25,17 @@
   Irvine, California · `PET` · score 80
 - **[Lead Nuclear Medicine & PET/CT Imaging Supervisor](https://www.jobleads.com/us/job/lead-nuclear-medicine-pet-ct-imaging-supervisor--irvine--e72e6997ef08d73550ab566a31dc8f4b7)** — UCI group  
   Irvine, California · `PET` · score 80
-- **[PET & Nuclear Medicine Technologist — Patient Care & Growth](https://www.learn4good.com/jobs/anaheim/california/healthcare/5697867149/e/)** — RadNet, Inc.  
-  Anaheim, California · `PET` · score 80
 - **[Oncology Molecular Imaging & Theranostics Technologist](https://www.jobleads.com/us/job/oncology-molecular-imaging-theranostics-technologist--corona--e96977d4d3d977f32e0d947ed270fee6f)** — City of Hope  
   Corona, California · `PET` `theranostics` · score 80
 - **[PET/CT Nuclear Medicine Tech — On-Call](https://www.jobleads.com/us/job/pet-ct-nuclear-medicine-tech-on-call--orange--e8ef1b9289dc1560263472685a6528c4b)** — UC Irvine  
   Orange, California · `PET` · score 73
 - **[Nuclear Medicine Technologist | Advanced Diagnostic Imaging](https://www.learn4good.com/jobs/anaheim/california/healthcare/5698718399/e/)** — UCI group  
   Anaheim, California · `SPECT` · score 55
-- **[Nuclear Medicine Technologist – Diagnostic Imaging](https://www.learn4good.com/jobs/irvine/california/healthcare/5697528607/e/)** — Adventist Health  
-  Irvine, California · score 55
 - **[Part-Time Nuclear Medicine Technologist | Imaging Expert](https://www.jobleads.com/us/job/part-time-nuclear-medicine-technologist-imaging-expert--corona--eaaf7111b28763fd5b57ce4a124bed909)** — UHS  
   Corona, California · score 55
 - **[Nuclear Medicine Technologist - Nuclear](https://providence.jobs/orange-ca/nuclear-medicine-technologist-nuclear/1718896E820C4C6A85A96DC322647FE4/job/)** — Providence  
   Orange, California · `good-schedule` `per-diem` · score 52
 - **[Per Diem Nuclear Medicine Tech — Patient-Focused Diagnostics](https://www.jobleads.com/us/job/per-diem-nuclear-medicine-tech-patient-focused-diagnostics--corona--e18ad04636f9b61d94b9f0a261dd5d554)** — UHS  
-  Corona, California · `per-diem` · score 47
-- **[Per Diem Nuclear Medicine Technologist | Advanced Imaging](https://www.learn4good.com/jobs/corona/california/healthcare/5733029445/e/)** — Universal Health Services Inc.  
   Corona, California · `per-diem` · score 47
 - **[Nuclear Medicine Technologist - Nuclear](https://talents.vaia.com/companies/providence-service/la-puente/nuclear-medicine-technologist-nuclear-275119504/)** — Providence Service  
   La Puente, California · `good-schedule` `per-diem` · score 45
@@ -49,17 +43,17 @@
   Irvine, California · `SPECT` · score 41
 - **[PD Nuclear Medicine Tech - Nuclear Medicine OP Irvine - Variable Shift](https://talents.vaia.com/companies/university-of-california-irvine-health/irvine/pd-nuclear-medicine-tech-nuclear-medicine-op-irvine-variable-shift-266260842/)** — University of California Irvine Health  
   Irvine, California · `SPECT` · score 41
-- **[Nuclear Medicine Technician](https://bebee.com/us/jobs/nuclear-medicine-technician-universal-health-services-corona--lensa-7428_5766cc0cb75f81c40536e50fcfa604503116ad989e71d30a655451b52fa157e8)** — Universal Health Services  
-  Corona, California · score 41
 
-#### Travel / Contract (2)
+#### Travel / Contract (3)
 
 - **[Local Contract Nuclear Medicine Technologist](https://www.learn4good.com/jobs/irvine/california/healthcare/5734034471/e/)** — MedPro Healthcare Staffing  
   Irvine, California · score 55
+- **[Travel Nuclear Medicine Tech](https://talents.vaia.com/companies/alliedtravelcareers/los-alamitos/travel-nuclear-medicine-tech-3245-per-week-in-los-alamitos-ca-270390267/)** — AlliedTravelCareers  
+  Los Alamitos, California · score 48
 - **[Travel Nuclear Medicine Tech - Make $3,162 - $3,357/week](https://www.linkedin.com/jobs/view/travel-nuclear-medicine-tech-make-%243-162-%243-357-week-at-aya-healthcare-4501572864)** — Aya Healthcare  
   Colton, California · score 34
 
-**Still open (not new, still apply-able):** 71 permanent (7 outpatient PET/CT) · 44 travel — see the dashboard.
+**Still open (not new, still apply-able):** 68 permanent (7 outpatient PET/CT) · 60 travel — see the dashboard.
 
 > ⚠️ **Coverage gap:** jooble, usajobs are switched off (no API key configured), so postings that only appear on Indeed/Google Jobs — e.g. small doctor-office jobs — are NOT being scanned. Fix: README → 'add 2 free API keys'.
 
