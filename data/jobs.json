@@ -659,7 +659,7 @@
    "url": "https://www.adzuna.com/details/5860891239?utm_medium=api&utm_source=23a30878"
   },
   "01671bd1118b5d77": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "AlliedTravelCareers",
@@ -5364,7 +5364,7 @@
    "description": "Triage Staffing is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements Specialty: Nuclear Medicine Technologist Discipline: Allied Health Professional Start Date: 01/25/2027 Duration: 13 weeks 24 hours per week Shift: 8 hours, days Employment Type: Travel Travel Radiology: Nuclear Medicine Tech Los Angeles Location: Los Angeles Start Date: 1/25/2027 Shift Details: 8H Days 24 hours per week Length: 13 WEEKS Apply for specific…",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "0ab8edd3d4706e34",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -5377,7 +5377,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist - $1,648 per week",
-   "url": "https://www.adzuna.com/land/ad/6006599153?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=40D2D6825909962010CF48D9124907141863EA35"
+   "url": "https://www.adzuna.com/land/ad/6006599153?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=40D2D6825909962010CF48D9124907141863EA35"
   },
   "0abd22e59b3c7dbf": {
    "active": false,
@@ -6448,7 +6448,7 @@
    "url": "https://davidcareers.com/jobs/ef4edd7f49b704f2c9e342d6"
   },
   "0d2dfc6ae54bb006": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": "Los Alamitos",
    "company": "AlliedTravelCareers",
@@ -11068,7 +11068,7 @@
    "description": "Job Description \\n Atlas MedStaff is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n Job Description:\\n This 13-week travel assignment in Santa Monica is designed for a Nuclear Medicine Technologist supporting…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "15e31d189e60c2ca",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -11081,7 +11081,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001772966?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=7FE1A94A911969CBD145EACA9FD48B02488CE563"
+   "url": "https://www.adzuna.com/land/ad/6001772966?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=7FE1A94A911969CBD145EACA9FD48B02488CE563"
   },
   "15f46bc18b0b3aa0": {
    "active": false,
@@ -11231,7 +11231,7 @@
    "url": "https://www.monster.com/job-openings/nuclear-medicine-technologist-costa-mesa-ca--d5a64b39-2dd0-4010-9e2f-0586787483f2"
   },
   "1631e48ce8d6a453": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Corona",
    "company": "UHS",
@@ -11575,7 +11575,7 @@
    "description": "Nuclear Medicine Tech Location: Santa Monica, CA Agency: Cynet Health Pay: $2,801 per week Shift Information: Days - 5 days x 8 hours Contract Duration: 13 Weeks Start Date: 1/11/2027 About the Position Job Title: Nuclear Medicine Technologist Profession: Radiology / Cardiology Specialty: Nuclear Medicine Duration: 13 weeks Shift: Day 5x8-Hour Hours per Shift: 08:30 - 17:00 Experience: 1 year required License: Valid state compact license required Certifications: BLS, ARRT required Must-Have: Mu…",
    "first_seen": "2026-12-15T11:36:54Z",
    "key": "170facc73b8bd993",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.026281,
    "location_raw": "Barrington, Los Angeles County",
    "location_tier": 0,
@@ -11591,7 +11591,7 @@
    "url": "https://www.adzuna.com/details/6004491922?utm_medium=api&utm_source=23a30878"
   },
   "172d6773a043e806": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": null,
    "company": "UCLA Health",
@@ -12999,7 +12999,7 @@
    "url": "https://www.snagajob.com/jobs/1300697913"
   },
   "19ef1aeb654a3db7": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Anaheim",
    "company": "Providence",
@@ -13427,6 +13427,31 @@
    ],
    "title": "Title Nuclear Medicine Tech",
    "url": "https://careers-primehealthcare.icims.com/jobs/268391/nuclear-medicine-tech/job"
+  },
+  "1a690b1addf1404f": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Irvine",
+   "company": "Hoag",
+   "description": "Position: Nuclear Medicine Tech II - PET/CT Cross-Training (Part-Time)\n\nHoag Memorial Hospital Presbyterian in California is seeking a Nuclear Medicine Technologist II for a part-time position. The technologist will perform routine and advanced nuclear medicine studies under supervision, with opportunity to cross train into PET/CT.\n\nCandidates should have an Associate degree or higher, CA CTNM license, ARRT-N/NMTCB-CNMT certifications, and at least 3 years of experience; BLS; will educate patients and document results. Call responsibilities may apply.\n\nAs a Nuclear Medicine Tech II - PET/CT Cross-Training (Part-Time), you will play an important part at Hoag in Irvine, CA, United States.\n\nJoi…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "1a690b1addf1404f",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.6845673,
+   "location_raw": "Irvine, California",
+   "location_tier": 1,
+   "longitude": -117.82650489999999,
+   "posted_at": "2026-12-08T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 80,
+   "source": "jsearch",
+   "source_job_id": "Y3oyZHZfNE5IVFdwTE52bEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2cxY0hCVVFtaHFVR1Y2WlRrMlVHd3lUMTlGU3poS1dIVnJRbWN4UzNSU1kzbzFWWE4yTVU5NFpVWXdNV3d0WXpCVGFGQjFjRGhJUmxGU2JGWllYMDUyWVZGdVNUSXpjVWhOT0ZOR0xVeEVhak5MTVZJd1VIcHJiemxKZEhSZmVVOVZUMmRpYTFoalZsbzVZalJCU0hSQmRtaDNRbFZGYUU0NGNXMHhiMFZ4WDBWbllVRVNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkRlNHUndZVkU1UVVGb1NtcHhhRUZYT0ZjNWNFbGZVMGRLYWpkQjo4OWQ3NDJmNA",
+   "state": "CA",
+   "tags": [
+    "PET"
+   ],
+   "title": "Nuclear Medicine Tech II - PET​/CT Cross-Training; Part-Time",
+   "url": "https://www.learn4good.com/jobs/irvine/california/healthcare/5716239916/e/"
   },
   "1a733341101ac9d6": {
    "active": false,
@@ -14360,7 +14385,7 @@
    "url": "https://www.jobleads.com/us/job/per-diem-nuclear-medicine-tech-patient-focused-diagnostics--corona--e18ad04636f9b61d94b9f0a261dd5d554"
   },
   "1c3ba1389d00293f": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": null,
    "company": "United Medical Imaging Healthcare",
@@ -14559,7 +14584,7 @@
    "description": "```html Nuclear Medicine Tech Location: Santa Monica, California Schedule: 5x8 Days About Cuready Healthcare Staffing Cuready Healthcare Staffing is a trusted leader in healthcare staffing, dedicated to connecting highly qualified healthcare professionals with facilities nationwide. Founded on a commitment to integrity, service, and quality patient care, Cuready partners with hospitals, clinics, long-term care facilities, and outpatient centers to deliver reliable staffing solutions. Our experi…",
    "first_seen": "2026-12-17T19:25:04Z",
    "key": "1ca6050a101d6097",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.026281,
    "location_raw": "Barrington, Los Angeles County",
    "location_tier": 0,
@@ -14696,7 +14721,7 @@
    "url": "https://www.simplyhired.com/job/P856mEWZFrOwReFK2XX4tdiIq7Dj_vfhj4VqmBH2rfZNtDwu3RrM2g"
   },
   "1cdee0a3d387df57": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": "Irvine",
    "company": "MedPro Healthcare Staffing",
@@ -15421,6 +15446,32 @@
    "title": "Nuclear Medicine Technologist I​/II – Oncology Imaging & PET​/CT",
    "url": "https://www.learn4good.com/jobs/corona/california/healthcare/5628444735/e/"
   },
+  "1dfcc47a2bcca0b8": {
+   "active": true,
+   "category": "hospital-other",
+   "city": null,
+   "company": "Lancesoft INC",
+   "description": "Job Description Job Description Nuclear Medicine Technologist Location: Costa Mesa, CA Pay: $65.00–$72.00/hour Schedule: Monday–Friday, no nights or weekends Job Summary Seeking a Nuclear Medicine Technologist to work in a fast-paced, high-volume clinical environment. The role involves performing brain SPECT scans, patient preparation and dosing, image processing, quality control, and hot lab duties. Key Responsibilities Perform brain SPECT scans and related QA procedures. Prepare patients for …",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "1dfcc47a2bcca0b8",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.683414,
+   "location_raw": "Costa Mesa, Orange County",
+   "location_tier": 1,
+   "longitude": -117.907324,
+   "posted_at": "2026-12-14T08:01:21Z",
+   "salary_raw": "$135,200–$149,760/yr",
+   "score": 60,
+   "source": "adzuna",
+   "source_job_id": "6003716793",
+   "state": null,
+   "tags": [
+    "SPECT",
+    "good-schedule"
+   ],
+   "title": "Nuclear Medicine Technologist - Brain SPECT | $65-$72/Hour | M-F",
+   "url": "https://www.adzuna.com/land/ad/6003716793?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=9F7529DD33F9A79454EBC583CD7FD0ACD2A03D8A"
+  },
   "1dfd3000a7888762": {
    "active": false,
    "category": "hospital-other",
@@ -15447,7 +15498,7 @@
    "url": "https://www.learn4good.com/jobs/anaheim/california/healthcare/5697906938/e/"
   },
   "1e06deeade0acf55": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": null,
    "company": "AMEN CLINICS, INC., A MEDICAL CORPORATION",
@@ -15878,6 +15929,31 @@
    "tags": [],
    "title": "Travel Nuclear Medicine Tech - $2,874 per week",
    "url": "https://recruitmednow.com/joblistings/1cw1zlatzml7-8b24-679087c-c00df-ba91c4128b8749be"
+  },
+  "1f1a78139c1dee2e": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Irvine",
+   "company": "Intermountain Healthcare Inc.",
+   "description": "Intermountain Health is seeking a Nuclear Medicine/PET-CT Technologist to perform diagnostic exams, work with radiologists, and ensure high-quality imaging. The role requires ARRT or NMTCB certification, a state license, BLS, IV competency, and about one year of Nuclear Medicine experience.\n\nYou’ll join a team focused on safety, accuracy, and patient comfort in a fast-paced hospital setting.\n\nLocation:\n\nGood Samaritan Hospital, Lafayette, CO.\n\nOur team is growing, and we are hiring a PET/CT & Nuclear Medicine Tech — Impactful Diagnostic Imaging in CA, United States.\n\nWe are seeking a motivated PET/CT & Nuclear Medicine Tech — Impactful Diagnostic Imaging to join Intermountain Healthcare Inc.…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "1f1a78139c1dee2e",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.6845673,
+   "location_raw": "Irvine, California",
+   "location_tier": 1,
+   "longitude": -117.82650489999999,
+   "posted_at": "2026-12-06T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 80,
+   "source": "jsearch",
+   "source_job_id": "MkUwR0ZuVk5rcWk0Q3RwSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZak5rWkUxb1V6Sm1jR1pRVldwWldFSmpUVU4wYVZCVmQybzVjVWhtYlVjNVJGRTFMWFJTVVhSTFNqZFVOREl4U1dSVlVWUlRXblJzV0ZCbFVVSnFiblJ5VXpGclJqZHBXRkZwYW1oTFFrTTNlVFZGWXpGc2RtZEtWR2R3TkV0cmREVkhjRlJoVWpsbmEwUTBkMjkzTkc5VWF6VjZWVGRYTUhWVFQzVTVSbk54ZWtoRU4zRVNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkRmVHRlBWMWhPVGkwMVlsSlZSMUozVTNNNVZqZERhM2R0TlhkQjozY2Y3ODMwMA",
+   "state": "CA",
+   "tags": [
+    "PET"
+   ],
+   "title": "PET​/CT & Nuclear Medicine Tech — Impactful Diagnostic Imaging",
+   "url": "https://www.learn4good.com/jobs/irvine/california/healthcare/5705186003/e/"
   },
   "1f21ed4838304a1c": {
    "active": false,
@@ -17455,7 +17531,7 @@
    "url": "https://www.adzuna.com/land/ad/5941966425?se=kvczZHfS8RGql-zd2-dooQ&utm_medium=api&utm_source=23a30878&v=8D0FD720F647844C55EB73F216D1B9B380A51324"
   },
   "22eeaa5ed6f180c0": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "AlliedTravelCareers",
@@ -18087,7 +18163,7 @@
    "description": "&lt;p&gt;Performs nuclear medicine and PET exams maintaining maximal patient safety and comfort.&nbsp; Exams include all parts of the vasculature structures and organ systems.\nPIH Health is a nonprofit, regional healthcare network that serves approximately 3 million residents in the Los Angeles County, Orange County and San Gabriel Valley region. The fully integrated network is comprised of PIH Health Downey Hospital, PIH Health Good Samaritan Hospital, PIH Health Whittier Hospital, 37 outpatient medical office buildings, a multispecialty medical (physician) group, home healthcare services and hospice care, as well as heart, cancer, digestive health, orthopedics, women&rsquo;s health, urgent…",
    "first_seen": "2026-11-24T01:48:09Z",
    "key": "241418b94c59896e",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Whittier, California",
    "location_tier": 2,
@@ -19315,7 +19391,7 @@
    "description": "Job Description \\n PRN Healthcare is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/25/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n About PRN Healthcare\\n \\n Our story starts with a 21-year-old CNA named Pete Hietpas. Pete was diligently working in eastern Wis…",
    "first_seen": "2026-12-19T02:31:30Z",
    "key": "2669ee7ac996aeb7",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -19328,7 +19404,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6010324115?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=495C66CB23DA2FDD7B0607A6417CFC76F4C95379"
+   "url": "https://www.adzuna.com/land/ad/6010324115?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=495C66CB23DA2FDD7B0607A6417CFC76F4C95379"
   },
   "266ba019f5814719": {
    "active": false,
@@ -19559,7 +19635,7 @@
    "description": "Job Description \\n TotalMed Allied is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n \\n We are looking for a Nuclear Medicine Technologist (NMT) for an immediate travel opening in Santa Monica, CA. The right …",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "2700c2ed9208bb3b",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -19572,7 +19648,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001756796?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=73E9939BE5096195AD1526F582E27557A6100DA7"
+   "url": "https://www.adzuna.com/land/ad/6001756796?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=73E9939BE5096195AD1526F582E27557A6100DA7"
   },
   "271ad845b97cf924": {
    "active": false,
@@ -23866,7 +23942,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Host Healthcare Pay: $1,921 to $2,110 per week Shift Information: Days Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position Host Healthcare is an award-winning travel healthcare company with an immediate opening for this Nuclear Medicine Technologist position in Los Angeles, CA. If you are interested in this position, please contact your recruiter and reference Job 2352764",
    "first_seen": "2026-12-17T19:25:04Z",
    "key": "307475b6a000fcc6",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -24057,7 +24133,7 @@
    "description": "Job Description \\n KTI Health is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n \\n Travel Nuclear Medicine Technologist – Job Opportunity \\n Location: Santa Monica, California Position: Travel Nuclear Medicin…",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "30956ce4784c3ba8",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -24070,7 +24146,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6006271002?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=B0F136FF35648AF26200CFE2F597236CBF746F98"
+   "url": "https://www.adzuna.com/land/ad/6006271002?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=B0F136FF35648AF26200CFE2F597236CBF746F98"
   },
   "3098a7aa1471c36a": {
    "active": false,
@@ -27232,6 +27308,31 @@
    "title": "Part-Time Nuclear Medicine Technologist | Imaging Expert",
    "url": "https://www.jobleads.com/us/job/part-time-nuclear-medicine-technologist-imaging-expert--corona--eaaf7111b28763fd5b57ce4a124bed909"
   },
+  "36a3e12d5d6a82ac": {
+   "active": true,
+   "category": "outpatient-pet",
+   "city": "Anaheim",
+   "company": "Akumin Inc.",
+   "description": "PET/CT Technologist # Careers ## PET/CT Technologist Apply :\nLos Angeles, CA :\nRidgecrest, CA :\nSan Bernardino, CA :\nThousand Oaks, CA :\nFull time :\nPosted Yesterday :\n• * Sign On Bonus of $10,000 provided!\n• * Akumin is a leading provider of outpatient radiology and oncology services, partnering with top hospitals and health systems nationwide to deliver advanced diagnostic imaging and exceptional patient care close to home. With a national footprint, cutting-edge technology, and a strong commitment to innovation and patient-centered care, our teams play a vital role in improving outcomes for millions of patients each year.\n• * Mobile PET/CT Technologist (Multi-Site Role with Competitive Tr…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "36a3e12d5d6a82ac",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.836593199999996,
+   "location_raw": "Anaheim, California",
+   "location_tier": 1,
+   "longitude": -117.9143012,
+   "posted_at": "2026-12-14T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 100,
+   "source": "jsearch",
+   "source_job_id": "dWZDNU9MdFRjQ1RXaXV4ZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbU5KYlZWc1VFNVZUa2RNYm1nMlkwVnhVemx0T1hkVVVXODBRVGRhT1RCRFdVRlFWMnM1VDNwcGJVb3pUazVNVUhWbldIVlZRVFp1ZFZoNFVVTjNVMnB5ZVhGU09HMXFkbEZzTkVnd1NUTk9iRjlwVEZVeVpFZHJWeTF1YTE5bmRYZFdWMjVoTUhadFdsQmlkbTFFWWtVMGJ6WXRjbloxVEVzdFRIVkhTa0UxZHkxT2FrNFNGMGR3VVhOaExWOWhVRXB4YTJ0a1ZWQTBUVWhYTmxGSkdpSkJTRTR3UlRkRkxYaFZVbWxTWlUxVWIwTkZWMUpEVmxobFRXSjBTamhHUVVwbjpiZGRjOTdiZg",
+   "state": "CA",
+   "tags": [
+    "PET"
+   ],
+   "title": "PET​/CT Technologist",
+   "url": "https://www.learn4good.com/jobs/anaheim/california/healthcare/5728279732/e/"
+  },
   "36a4570f35df7bd1": {
    "active": false,
    "category": "travel",
@@ -28286,7 +28387,7 @@
    "description": "Job Description \\n First Connect Health is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n \\n Position: Nuclear Medicine Tech \\n Location: Santa Monica, CA \\n Assignment Length: 13 Weeks \\n Shift: 8-Hour Days …",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "39620ad4e2e07abc",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -28299,7 +28400,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001784648?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=1AD0FFC0A7AFB424016432A7BD645CE7C5603CBB"
+   "url": "https://www.adzuna.com/land/ad/6001784648?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=1AD0FFC0A7AFB424016432A7BD645CE7C5603CBB"
   },
   "396950d2ee998e64": {
    "active": false,
@@ -29382,7 +29483,7 @@
    "description": "Job Description \\n Prime Staffing is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours \\n Employment Type: Travel \\n \\n About the Position \\n Specialty: Nuclear Medicine Technologist \\n Experience: 1 year preferred in a clinical setting \\n License: A…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "3ae82068592874a6",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -29395,7 +29496,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001793089?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=EE66C1BF01EF1D98DB05A9C8107215F8BB7AB81F"
+   "url": "https://www.adzuna.com/land/ad/6001793089?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=EE66C1BF01EF1D98DB05A9C8107215F8BB7AB81F"
   },
   "3aef4fa1448befbe": {
    "active": false,
@@ -29931,7 +30032,7 @@
    "url": "https://www.adzuna.com/details/5870614877?utm_medium=api&utm_source=23a30878"
   },
   "3be308eadb1b3283": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "Malone Healthcare",
@@ -32266,6 +32367,31 @@
    "title": "PET​/CT Nuclear Medicine Technologist; On-Call",
    "url": "https://www.learn4good.com/jobs/orange/california/healthcare/5584492505/e/"
   },
+  "4071938c8b22aae1": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Rancho Cucamonga",
+   "company": "RadNet",
+   "description": "Job Opportunity This job is located in California (see specific locations below) with a sign on bonus or relocation assistance up to $20,000\n\nLocations with openings:\n• Anaheim\n• Bakersfield\n• Beverly Hills\n• Inglewood\n• Lancaster\n• Los Angeles\n• Murrieta\n• Newport Beach\n• Orange\n• Oxnard\n• Pasadena\n• Rancho Cucamonga\n• Tarzana\n• Temecula\n• Thousand Oaks\n• Santa Clarita\n• Signal Hill\n• Simi Valley\n• Ventura Shifts available: Full-Time, Part-Time and Per-Diem\n\nYou will:\n• Perform high quality nuclear medicine and/or positron emission tomography/computed tomography images on patients while providing excellent care.\n• Follow company established nuclear medicine protocols and procedures.\n• Under…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "4071938c8b22aae1",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 34.1065201,
+   "location_raw": "Rancho Cucamonga, California",
+   "location_tier": 2,
+   "longitude": -117.5934626,
+   "posted_at": "2026-12-11T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 73,
+   "source": "jsearch",
+   "source_job_id": "ZDVELWhNbFhaRUpJR3kyVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGRoZDNSS1dGTjJaR0p5WWswMk9WRXRaMDR0Y2w4NU1uTnlhVFpEVFY5Uk5URTVhSGh6TFdGaGVtUTFSWFV0TTBreGJsOXlVRVJJVVMxSE5XZHVVRVZmVlVwb05GZHRTVUpLUkc5bFlqUnFiMUZwUWsxQloySkNUM0Z3TVRseVkwcEpTSFYyVm10WllrRmZSWEJZWkhabk0yOW1Za3hGZVRWMFNrUmtNRE5VYlhaYU5rd1NGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkR1dHMXdMWGw0YnpSbVR6Qm5OazlaVjNrNFEwVk5TMjVMWmpoUjowNjg2ODA4OA",
+   "state": "CA",
+   "tags": [
+    "PET"
+   ],
+   "title": "Nuclear Medicine/PET Technologist",
+   "url": "https://us.trabajo.org/job-28646-ed93d9f4cebf9dde1bed25d212586b52"
+  },
   "4073362ec9355829": {
    "active": false,
    "category": "hospital-other",
@@ -32644,7 +32770,7 @@
    "url": "https://www.adzuna.com/details/5911312724"
   },
   "4144d6f0be1d78e7": {
-   "active": true,
+   "active": false,
    "category": "outpatient-pet",
    "city": null,
    "company": "Akumin",
@@ -32744,7 +32870,7 @@
    "url": "https://www.adzuna.com/land/ad/5981324372?se=lCZa8S7w8RGPmbCMID-X8Q&utm_medium=api&utm_source=23a30878&v=70F6FF6619EF7EA74F0F3A0ECE093956F7551D61"
   },
   "419461359f85346a": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "Focus Staff",
@@ -33551,7 +33677,7 @@
    "description": "Job Description \\n Stability Healthcare is seeking a local contract Nuclear Medicine Technologist for a local contract job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Local Contract \\n \\n Stability Healthcare is looking for a Nuclear Med Tech Allied contract position in Santa Monic…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "43227f4d9f8e4b62",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -33564,7 +33690,7 @@
    "state": null,
    "tags": [],
    "title": "Local Contract Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001756705?se=tojbDQ3_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=23a30878&v=AA2FA8E69E1867F855E82B299B69189E7F4A28E6"
+   "url": "https://www.adzuna.com/land/ad/6001756705?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=AA2FA8E69E1867F855E82B299B69189E7F4A28E6"
   },
   "43259b1d5283e8b4": {
    "active": false,
@@ -34019,7 +34145,7 @@
    "description": "Shared Imaging is a privately held organization that has been committed to growing organically and has doubled our revenue in the past 10 years and is committed to having the best technology possible to help support our clients. We pride ourselves on our \"White Glove\" service model by delivering the best patient experience possible. Shared Imaging is currently looking to hire a Full Time PET/CT Technologist in the Fontana, CA and Riverside, CA area offering a $20,000 sign-on bonus. Work Schedul…",
    "first_seen": "2026-11-25T23:13:01Z",
    "key": "43b4ae5496495899",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 33.806246,
    "location_raw": "Nuevo, Riverside County",
    "location_tier": 2,
@@ -35165,7 +35291,7 @@
    "description": "Job Description Job Description Nuclear Medicine Technologist Location: Costa Mesa, CA Pay Rate: $70–$80 per hour Job Type: Full-Time Schedule: Monday–Friday Work Setting: On-site Job Overview: We are seeking an experienced Nuclear Medicine Technologist to join a clinical imaging team in Costa Mesa, California. The ideal candidate will be fully licensed, capable of independently performing nuclear medicine procedures, and comfortable working in a fast-paced, high-volume clinical environment. Th…",
    "first_seen": "2026-12-21T22:17:50Z",
    "key": "45edf1766cc614d4",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 33.683414,
    "location_raw": "Costa Mesa, Orange County",
    "location_tier": 1,
@@ -35180,7 +35306,7 @@
     "good-schedule"
    ],
    "title": "Nuclear Medicine Technologist- \"No Nights or Weekends\"",
-   "url": "https://www.adzuna.com/land/ad/6002981130?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=7F25520630BDE1944B5C776A4512F9C2DA82B2BE"
+   "url": "https://www.adzuna.com/land/ad/6002981130?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=7F25520630BDE1944B5C776A4512F9C2DA82B2BE"
   },
   "45f6d9eb239c3575": {
    "active": false,
@@ -36895,7 +37021,7 @@
    "description": "Job Description \\n Focus Staff is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n We currently have a client in Santa Monica, CA looking for a Nuclear Medicine Technologst (Traveling Nuc Med)! \\n Focus Staff i…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "490ab2a20afa0a7c",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -36908,7 +37034,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001766720?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=3C9DF5F469735DE75264D4FF3647CA4FAE768B39"
+   "url": "https://www.adzuna.com/land/ad/6001766720?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=3C9DF5F469735DE75264D4FF3647CA4FAE768B39"
   },
   "49179995cec2eb7e": {
    "active": false,
@@ -37362,7 +37488,7 @@
    "description": "&lt;p&gt;Performs nuclear medicine and PET exams maintaining maximal patient safety and comfort.&nbsp; Exams include all parts of the vasculature structures and organ systems.\nPIH Health is a nonprofit, regional healthcare network that serves approximately 3 million residents in the Los Angeles County, Orange County and San Gabriel Valley region. The fully integrated network is comprised of PIH Health Downey Hospital, PIH Health Good Samaritan Hospital, PIH Health Whittier Hospital, 37 outpatient medical office buildings, a multispecialty medical (physician) group, home healthcare services and hospice care, as well as heart, cancer, digestive health, orthopedics, women&rsquo;s health, urgent…",
    "first_seen": "2026-11-24T01:48:09Z",
    "key": "4a137676ffe074b3",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Whittier, California",
    "location_tier": 2,
@@ -39035,14 +39161,14 @@
    "url": "https://www.soliant.com/jobs/imaging-nuclear-medicine-corona-ca/9530621-92880/?detail_cat=5602"
   },
   "4d5be2448b0b48bc": {
-   "active": false,
+   "active": true,
    "category": "travel",
    "city": null,
    "company": "Voca Healthcare",
    "description": "Job Description \\n Voca Healthcare is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n \\n Benefits available on 1st of the month after start: \\n \\n Holiday pay \\n Weekly pay \\n Retention bonus \\n 401k retiremen…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "4d5be2448b0b48bc",
-   "last_seen": "2026-12-22T04:08:26Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -39055,7 +39181,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001756588?se=kPGPML398RGWcp-dV2JoTQ&utm_medium=api&utm_source=23a30878&v=9235568F181EA4CD065B83907A52A7A93F4E8752"
+   "url": "https://www.adzuna.com/land/ad/6001756588?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=9235568F181EA4CD065B83907A52A7A93F4E8752"
   },
   "4d70bd254df06054": {
    "active": false,
@@ -43271,7 +43397,7 @@
    "description": "Job Description \\n Medical Solutions Allied is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n \\n We’re seeking talented healthcare professionals whose adventure game is as strong as their clinical game. Those that want flexibility and …",
    "first_seen": "2026-12-23T20:11:45Z",
    "key": "5572d72c903c7563",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -43284,7 +43410,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6018547539?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=8C25BD52CBF17972ECB3D0061EA28F38B3E6215A"
+   "url": "https://www.adzuna.com/land/ad/6018547539?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=8C25BD52CBF17972ECB3D0061EA28F38B3E6215A"
   },
   "557b63e6dec92ea3": {
    "active": false,
@@ -45894,7 +46020,7 @@
    "description": "Job Description \\n MedPro Healthcare Allied Staffing is seeking a local contract Nuclear Medicine Technologist for a local contract job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Local Contract \\n \\n \\n MedPro Healthcare Staffing , a Joint Commission-certified staffing agency, is …",
    "first_seen": "2026-12-19T18:47:23Z",
    "key": "5a24fb1f4ba9fbc0",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -45907,7 +46033,7 @@
    "state": null,
    "tags": [],
    "title": "Local Contract Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6011001108?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=2E904F444DE4B4B15EC2A01E02878A12825D4F98"
+   "url": "https://www.adzuna.com/land/ad/6011001108?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=2E904F444DE4B4B15EC2A01E02878A12825D4F98"
   },
   "5a32acc188019cf6": {
    "active": false,
@@ -46176,7 +46302,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Host Healthcare Pay: $1,921 to $2,110 per week Shift Information: Days Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position AlliedTravelCareers is working with Host Healthcare to find a qualified Nuclear Medicine Tech in Los Angeles, California, 90095! Host Healthcare is an award-winning travel healthcare company with an immediate opening for this Nuclear Medicine Technologist position in Los Angeles, CA. If you are interes…",
    "first_seen": "2026-12-17T19:25:04Z",
    "key": "5aa429a144cd65da",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -47129,7 +47255,7 @@
    "url": "https://us.trabajo.org/job-2283-2081eb0f0920fd27a6cfdc0522bf6e9e"
   },
   "5ca1c3344fe842c8": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Corona",
    "company": "Riveredge Hospital",
@@ -48089,7 +48215,7 @@
    "url": "https://main.hercjobs.org/jobs/22772225/nuclear-medicine-technologist-nuclear-medicine-op-orange-ft-day"
   },
   "5e5b489b7883740f": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Irvine",
    "company": "Intermountain Healthcare Inc.",
@@ -48410,7 +48536,7 @@
    "description": "",
    "first_seen": "2026-10-22T01:41:00Z",
    "key": "5ee440f2d4875473",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Fountain Valley, CA",
    "location_tier": 1,
@@ -48925,7 +49051,7 @@
    "description": "",
    "first_seen": "2026-08-14T15:23:24Z",
    "key": "5ffb14adace1a9c9",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Riverside, CA, Onsite, Regular, Per Diem, Variable shift, 1 hours",
    "location_tier": 2,
@@ -49289,7 +49415,7 @@
    "url": "https://www.learn4good.com/jobs/orange/california/healthcare/5706006854/e/"
   },
   "60a8728ddf4e52cf": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "Coast Medical Service",
@@ -49319,7 +49445,7 @@
    "description": "Job Description \\n Trustaff Allied is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/25/2027 \\n Duration: 13 weeks \\n 24 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n As a Nuclear Medicine Technologist, you'll prepare radiopharmaceuticals and other medications used to diagnose and treat spe…",
    "first_seen": "2026-12-17T03:24:20Z",
    "key": "60a8c4129e16b6d2",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -49332,17 +49458,17 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6007354236?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=C11BD77C793CAFC5FCEF07458FB213D3DB144DD0"
+   "url": "https://www.adzuna.com/land/ad/6007354236?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=C11BD77C793CAFC5FCEF07458FB213D3DB144DD0"
   },
   "60ac411f991469ea": {
-   "active": false,
+   "active": true,
    "category": "travel",
    "city": null,
    "company": "Triage Staffing",
    "description": "Job Description \\n Triage Staffing is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n Travel Radiology: Nuclear Medicine Tech Santa Monica, CA \\n Location: Santa Monica, CA \\n Start Date: 1/11/2027 \\n Shift De…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "60ac411f991469ea",
-   "last_seen": "2026-12-22T04:08:26Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -49355,7 +49481,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001753751?se=kPGPML398RGWcp-dV2JoTQ&utm_medium=api&utm_source=23a30878&v=9C26093C71F15E104691ED6BCF503AEF5CE8338C"
+   "url": "https://www.adzuna.com/land/ad/6001753751?se=wJRAn0v_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=9C26093C71F15E104691ED6BCF503AEF5CE8338C"
   },
   "60b3149ba5140a0e": {
    "active": false,
@@ -49925,7 +50051,7 @@
    "description": "Deliver diagnostic excellence—performing advanced Nuclear Medicine and PET/CT exams with precision, safety, and compassion while keeping patients at the center of every procedure.\nAt SimonMed, diagnostic quality starts with you. Our Nuclear Medicine / PET-CT Technologists are essential to delivering the advanced outpatient imaging our patients and referring physicians depend on. From oncology PET/CT and amyloid imaging to cardiac studies and the latest dual-energy CT protocols, this role sits at the intersection of cutting-edge technology and meaningful patient care—and it requires a technologist who takes both seriously.\nWe are looking for a tech who takes pride in precise, diagnostically c…",
    "first_seen": "2026-08-27T23:53:29Z",
    "key": "618c6b8342e57df5",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Arizona",
    "location_tier": 0,
@@ -50645,14 +50771,14 @@
    "url": "https://www.ayahealthcare.com/travel-nursing-job/3561682/"
   },
   "62e30144d621de33": {
-   "active": false,
+   "active": true,
    "category": "hospital-other",
    "city": null,
    "company": "Lancesoft INC",
    "description": "Job Description Job Description The clinic is seeking an experienced, fully licensed Nuclear Medicine Technologist to independently perform nuclear medicine procedures in a fast-paced, high-volume clinical environment. This on-site, Monday–Friday , days offers $70–$80 per hour, and has no weekend or night shifts . The role is available to start ASAP. Responsibilities Prepare patients for nuclear medicine procedures. Administer radiopharmaceutical doses according to protocols. Perform brain SPEC…",
    "first_seen": "2026-12-16T07:07:08Z",
    "key": "62e30144d621de33",
-   "last_seen": "2026-12-22T04:08:26Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 33.683414,
    "location_raw": "Costa Mesa, Orange County",
    "location_tier": 1,
@@ -50667,7 +50793,7 @@
     "good-schedule"
    ],
    "title": "Nuclear Medicine Tech - High Pay  Great Benefits | No Weekends | Days",
-   "url": "https://www.adzuna.com/land/ad/6005583989?se=kPGPML398RGWcp-dV2JoTQ&utm_medium=api&utm_source=23a30878&v=3FDDC31C3D677B7F59313716E445122F9965E3B8"
+   "url": "https://www.adzuna.com/land/ad/6005583989?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=3FDDC31C3D677B7F59313716E445122F9965E3B8"
   },
   "62e5d8a5a3d2b3b7": {
    "active": false,
@@ -52448,6 +52574,29 @@
    "title": "Travel Nuclear Medicine Tech - $3,245 per week in Los Alamitos, CA",
    "url": "https://www.adzuna.com/details/5975348308?utm_medium=api&utm_source=23a30878"
   },
+  "66a32455d61a6be4": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Anaheim",
+   "company": "Providence",
+   "description": "Description Nuclear Medicine Technologist at Providence Mission Hospital in Mission Viejo, CA. This position is Full Time and will work <40>-hour, Variable shifts. Providence Mission Hospital in Mission Viejo has received Magnet designation in 2012, 2017, 2021 and are in the process of earning our fourth designation in 2025! This is a prestigious designation from the American Nurses Credentialing Center (ANCC), which recognizes organizations that provide the highest-quality care. Only eight percent of hospitals nationwide have achieved Magnet designation. We are also recognized as one of the best regional hospitals in 18 types of care by U.S. News & World Report, including orthopedic and gas…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "66a32455d61a6be4",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.836593199999996,
+   "location_raw": "Anaheim, California",
+   "location_tier": 1,
+   "longitude": -117.9143012,
+   "posted_at": "2026-12-11T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 55,
+   "source": "jsearch",
+   "source_job_id": "WjVlRzBYQ2JWRmE5TnNlOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVk5mZUdzNE1rUXhjbWxNVGxKUVZVVjNVVXBZTUZWYVEybHhUV0Z1TTAxQ2VYVjBRbTk2TjI5SVRWZzBkbTV1VUdsNE1qTlVNM1JtY25wSlMzSnJZbTF6VFVkeWRGQnJiM0V0WVY4emN6bGZjRTF0WXpsWFdHRkxka2hEUWs1RlNtRjFkMVY1U2tkM2NESnZZbEZaWmpnMVpVNURla3RqTUhOVFNXRk5hR0ZwVEc1d2VTMFNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkRlp6QTFWMVpwYUhrMGFrZEtjbUU0YTFoc1FsaG9RazVvZGpsQjo0NGZjYWMwYQ",
+   "state": "CA",
+   "tags": [],
+   "title": "Nuclear Medicine Technologist at Providence Anaheim, CA",
+   "url": "https://www.jobleads.com/us/job/nuclear-medicine-technologist-at-providence-anaheim-ca--anaheim--ecdc1738e2950b12007b2514b131c81e5"
+  },
   "66a497cd8b3d656c": {
    "active": false,
    "category": "travel",
@@ -53548,7 +53697,7 @@
    "url": "https://www.jobleads.com/us/job/nuclear-medicine-technologist-cnmt-patient-care-imaging--irvine--e4da2bc9fdb14358349526b19b02a7b97"
   },
   "68ae3e1ea50113b2": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": null,
    "company": "UCLA Health",
@@ -54567,7 +54716,7 @@
    "url": "https://jobs.stevenagefc.com/jobs/senior-nuclear-medicine-technologist-corona-california/3104198353-2/"
   },
   "6a527efef6187afd": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "MedPro Healthcare Staffing",
@@ -55569,7 +55718,7 @@
    "url": "https://www.learn4good.com/jobs/irvine/california/healthcare/5526556135/e/"
   },
   "6c730524038000fd": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "AlliedTravelCareers",
@@ -56595,7 +56744,7 @@
    "description": "Medical Solutions Allied is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements Specialty: Nuclear Medicine Technologist Discipline: Allied Health Professional Duration: 13 weeks 40 hours per week Shift: 8 hours, days Employment Type: Travel We’re seeking talented healthcare professionals whose adventure game is as strong as their clinical game. Those that want flexibility and high pay, we have the positions for you! Some of…",
    "first_seen": "2026-12-23T20:11:45Z",
    "key": "6e70e6c3a37da03a",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -56608,7 +56757,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist - $3,000 per week",
-   "url": "https://www.adzuna.com/land/ad/6018140876?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=60B87DD9D92A650A7E8C347828B6FAB7EAB8E320"
+   "url": "https://www.adzuna.com/land/ad/6018140876?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=60B87DD9D92A650A7E8C347828B6FAB7EAB8E320"
   },
   "6e7e7220a7d66253": {
    "active": false,
@@ -57964,7 +58113,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Cynet Health Pay: $2,217 per week Shift Information: Days - 3 days x 8 hours Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position AlliedTravelCareers is working with Cynet Health to find a qualified Nuclear Medicine Tech in Los Angeles, California, 90095! Job Title: Nuclear Medicine Technologist Profession: Radiology / Cardiology Specialty: Nuclear Medicine Tech Duration: 13 weeks Shift: Day Hours per Shift: 8 hours (06:30 …",
    "first_seen": "2026-12-23T20:11:45Z",
    "key": "70c489114b99c9eb",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -58391,7 +58540,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Focus Staff Pay: $2,906 to $2,966 per week Shift Information: Days - 3 days Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position AlliedTravelCareers is working with Focus Staff to find a qualified Nuclear Medicine Tech in Los Angeles, California, 90095! We currently have a client in Los Angeles, CA looking for a Nuclear Medicine Technologst (Traveling Nuc Med)! Focus Staff is seeking a traveling Certified Nuclear Medicine, …",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "715d7b4085fbc71b",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -60667,7 +60816,7 @@
    "url": "https://www.learn4good.com/jobs/orange/california/healthcare/5584492505/e/"
   },
   "75aac652ebfec43a": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Irvine",
    "company": "Hoag",
@@ -60936,7 +61085,7 @@
    "url": "https://www.linkedin.com/jobs/view/senior-nuclear-medicine-technologist-cardiology-at-providence-4453903597"
   },
   "76048c17241bc97d": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Anaheim",
    "company": "UCI group",
@@ -61138,7 +61287,7 @@
    "description": "Astrana Health is seeking a skilled and compassionate PET/CT Technologist to join our team on a per diem basis at Pacific Medical Imaging and Oncology Center (PMIOC) in Alhambra, CA The ideal candidate will perform cardiac procedures, ensure patient safety, and maintain compliance with regulatory standards. This role requires strong technical knowledge, attention to detail, and a commitment to high-quality patient care. Our Values: Put Patients First Empower Entrepreneurial Provider and Care Te…",
    "first_seen": "2026-11-14T19:24:26Z",
    "key": "7640df0db55e09c4",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.089911,
    "location_raw": "Alhambra, Los Angeles County",
    "location_tier": 2,
@@ -65649,7 +65798,7 @@
    "url": "https://bebee.com/us/jobs/nuclear-medicine-tech-per-diem-universal-health-services-corona-ca-united-states--appcast-7428_03bad4aa1ae33071417d637682504d5788b8302df00167e7086237aca98bdcc2"
   },
   "7fdf76134b11bcef": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "GetMed Staffing",
@@ -65753,7 +65902,7 @@
    "description": "",
    "first_seen": "2026-10-21T01:48:17Z",
    "key": "8005cc006e93da36",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Long Beach, CA",
    "location_tier": 2,
@@ -66772,6 +66921,31 @@
    "tags": [],
    "title": "Travel Nuclear Medicine Tech",
    "url": "https://www.adzuna.com/land/ad/5860951166?se=lmhEmxGk8RGEeLI7Dotn4Q&utm_medium=api&utm_source=23a30878&v=C3A622B952A9645431511AD381845BFAC6FD91C3"
+  },
+  "81cc18dfd2f7310d": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Irvine",
+   "company": "University of California Irvine",
+   "description": "PD Nuclear Medicine Technologist - Nuclear Medicine OP Irvine - Variable Shift\n\nReq ID: 161306\nLocation: Irvine, California\nDivision: Medical Center\nDepartment: Nuclear Medicine OP - Irvine\nPosition Type: PER_DIEM\nSalary Range Minimum: USD $76.52/Hr.\nSalary Range Maximum: USD $76.52/Hr.\n\nWho We Are\n\nUCI Health is one of California's largest academic health systems and the clinical enterprise of the University of California, Irvine. Established on July 1, 1976, UCI Health has grown into a 1,461-bed health system that includes UCI Health - Orange , UCI Health - Irvine , four Community Network hospitals and a growing network of ambulatory care centers across Orange and Los Angeles counties.\n\nAs…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "81cc18dfd2f7310d",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.6845673,
+   "location_raw": "Irvine, California",
+   "location_tier": 1,
+   "longitude": -117.82650489999999,
+   "posted_at": "2026-12-04T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 41,
+   "source": "jsearch",
+   "source_job_id": "bFFfVGF0Qzk0a1FHLU9HZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXhVT1ZWSk5UWklVVTVoYVY5NE1uUnpVazVyYlhKWUxYRm1RMmN4UjNCaWFUSm5jazlwYUZRNFprdGhabHBWT1VkRE5tSTRiVEIzZEVWc2NrbFlkR1ZzUWxGaE9IWjBNMlJ1VG1GdWFUYzBZMlJmZDBSUVduZ3djWEp3ZGpaTk4xcDJiVUZ0UjNGSGVIVXRaak40U0MxblNqRXlRWHBPTFV4TVNsbHFlVEkwWDJoUlkxZ1NGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkSFNHWkRkV294Y1ZVd09FMHlaMFpQYVZKTldtRldaMlJuTVUxbjoyMTNiODc5Ng",
+   "state": "CA",
+   "tags": [
+    "SPECT"
+   ],
+   "title": "PD Nuclear Medicine Technologist - Nuclear Medicine OP Irvine - Variable Shift",
+   "url": "https://main.hercjobs.org/jobs/22791006/pd-nuclear-medicine-technologist-nuclear-medicine-op-irvine-variable-shift"
   },
   "81e72ffb4e9ec90e": {
    "active": false,
@@ -68391,7 +68565,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Cynet Health Pay: $2,217 per week Shift Information: Days - 3 days x 8 hours Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position Job Title: Nuclear Medicine Technologist Profession: Radiology / Cardiology Specialty: Nuclear Medicine Tech Duration: 13 weeks Shift: Day Hours per Shift: 8 hours (06:30 - 15:00) Experience: 1 year of experience License: Valid licensure in Nuclear Medicine Technology Certifications: Valid certif…",
    "first_seen": "2026-12-23T20:11:45Z",
    "key": "84e3c50978c6f8de",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -70785,6 +70959,31 @@
    "title": "Nuclear Medicine Tech; PET​/CT Precision & Patient Care",
    "url": "https://www.learn4good.com/jobs/whittier/california/healthcare/5543982500/e/"
   },
+  "89517ce9cc4119f2": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Santa Ana",
+   "company": "RadNet, Inc.",
+   "description": "Position: Nuclear Medicine & PET Technologist - $20K Sign-On + Growth\nA leading healthcare provider in Los Angeles is seeking a Nuclear Medicine Technologist to join their dedicated team. You will perform nuclear medicine imaging, administer radionuclides, and ensure patient well-being in a fast-paced environment. The ideal candidate must have a current ARRT(N) or NMTCB certification, experience in a high-volume setting, and be BLS certified. We offer comprehensive medical, dental, and vision coverages, as well as wellness dollars and a 401(k) match.\nWe would love to welcome a new Nuclear Medicine & PET Technologist - $20K Sign-On + Growth to our organisation in CA, United States. This oppor…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "89517ce9cc4119f2",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.7454725,
+   "location_raw": "Santa Ana, California",
+   "location_tier": 1,
+   "longitude": -117.86765299999999,
+   "posted_at": "2026-12-06T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 80,
+   "source": "jsearch",
+   "source_job_id": "X3JXZW9fOHZhWnpnbzk2ekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3d5WkROcVNFbFhSR3B2V1RSWlVqbHdjbmgwY0RaWlFXMURSVjlqTUhSMU1rVnBUVll0ZGtGVE5WZGhiMDFQV2preWJ6TkNjVFkyWjB0UlVtTXliR2xyYzJoNll6VnBTekoxZWxoNlIyMVdTQzB3TTNSMWJIbEJXbnBQYTJzMVVXZGFPVXcwY1RGdFJ6VmtkRmd4UmpVd2NGaEtaMGh2UTBOME0wNHdXVFJyZW5VdGVYWVNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkR1UxWXphRkpxWDJjelZtOVZWM00zU1dSZk0yZE9ORlZTV2pkQjowNjg2ODA4OA",
+   "state": "CA",
+   "tags": [
+    "PET"
+   ],
+   "title": "Nuclear Medicine & PET Technologist",
+   "url": "https://www.learn4good.com/jobs/santa-ana/california/healthcare/5706517948/e/"
+  },
   "895b1d8777821b48": {
    "active": false,
    "category": "hospital-other",
@@ -71863,6 +72062,29 @@
    "tags": [],
    "title": "Nuclear Medicine Technologist",
    "url": "https://www.monster.com/job-openings/nuclear-medicine-technologist-corona-ca--e0e7e253-82d2-4870-806b-7a7c9de2d2b7"
+  },
+  "8b330b89a49dee05": {
+   "active": true,
+   "category": "travel",
+   "city": "Los Alamitos",
+   "company": "AlliedTravelCareers",
+   "description": "Nuclear Medicine Tech\n\nLocation: Los Alamitos, CA\n\nAgency: Medical Solutions\n\nPay: $3,245 per week\n\nShift Information: Days\n\nStart Date: ASAP\n\nAbout the Position\n\nAlliedTravelCareers is working with Medical Solutions to find a qualified Nuclear Medicine Tech in Los Alamitos, California, 90720!\n\nA facility in Los Alamitos, CA is seeking its next amazing Nuclear Medicine Technologist. Read on if this sounds like your perfect fit! Minimum of one (1) year of recent clinical experience required.\n\nNurses and allied healthcare professionals are in high demand nationwide, and our team of industry-leading, traveler-favorite recruiters can get you where you want to go — personally and professionally. …",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "8b330b89a49dee05",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.8032009,
+   "location_raw": "Los Alamitos, California",
+   "location_tier": 1,
+   "longitude": -118.07188939999999,
+   "posted_at": "2026-12-03T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 48,
+   "source": "jsearch",
+   "source_job_id": "WDlwOS13eE1JVnM4UDBSb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGd6Y25GbVJVOUhka2hMVlRkMmRXSkRjR3hsT0ZNeE1qVnhVbWxIUkU5VlZVSlBWRmg0ZDI5Uk9VNXBiRmRMWlhFNFlUSk5MVTFSTVdzd1dHeEJYMmxFYjFaalFVWkNhMDVxTVU5Q2JYZEJVR04wYTJoNmJrTlRZMTk2TW5oc1gwdEZVVTlETVhZNGJIY3diMjlQUzA1dU5YUlljVlF0VEdoSVZ6VlFObms0WW1RMlEyVVNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkRmJUWlBjbFJHVjJsVVJGUnFORGxtV2pSUFFYVm9RV2hOTkVabjo3NmY2OGM4YQ",
+   "state": "CA",
+   "tags": [],
+   "title": "Travel Nuclear Medicine Tech",
+   "url": "https://talents.vaia.com/companies/alliedtravelcareers/los-alamitos/travel-nuclear-medicine-tech-3245-per-week-in-los-alamitos-ca-270390267/"
   },
   "8b41962fb2a7d5e7": {
    "active": false,
@@ -76693,7 +76915,7 @@
    "url": "https://us.trabajo.org/job-4111-968da4438345c7b30936a3dec6b47866"
   },
   "952984465b83e197": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Santa Ana",
    "company": "RadNet, Inc.",
@@ -77526,7 +77748,7 @@
    "description": "Nuclear Medicine Tech Location: Santa Monica, CA Agency: Cynet Health Pay: $2,801 per week Shift Information: Days - 5 days x 8 hours Contract Duration: 13 Weeks Start Date: 1/11/2027 About the Position AlliedTravelCareers is working with Cynet Health to find a qualified Nuclear Medicine Tech in Santa Monica, California, 90404! Job Title: Nuclear Medicine Technologist Profession: Radiology / Cardiology Specialty: Nuclear Medicine Duration: 13 weeks Shift: Day 5x8-Hour Hours per Shift: 08:30 - 1…",
    "first_seen": "2026-12-15T11:36:54Z",
    "key": "96a800707c03fcc0",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.026281,
    "location_raw": "Barrington, Los Angeles County",
    "location_tier": 0,
@@ -77869,7 +78091,7 @@
    "description": "Job Description \\n Windsor Healthcare Recruitment Group, Inc. is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 12/28/2026 \\n Duration: 13 weeks \\n 43 hours per week \\n Shift: 12 hours, days \\n Employment Type: Travel \\n \\n \\n Travel Nuclear Medicine / PET-CT Technologist – California \\n Windsor Healthcare Recruitment …",
    "first_seen": "2026-12-11T07:14:43Z",
    "key": "971ac68097a2cbf3",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -77884,7 +78106,7 @@
     "PET"
    ],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/5997550271?se=rGZ6Dg3_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=3203D4F0AD2CB6BB5FDD687E3BC73EB553D186A9"
+   "url": "https://www.adzuna.com/land/ad/5997550271?se=DFPbn0v_8RG4kbb09vQSNg&utm_medium=api&utm_source=23a30878&v=3203D4F0AD2CB6BB5FDD687E3BC73EB553D186A9"
   },
   "9724524288c90f27": {
    "active": false,
@@ -79246,7 +79468,7 @@
    "url": "https://jobs.americancareercollege.edu/job/anaheim/clinical-manager-nuclear-medicine-technician/29205/99541494656"
   },
   "9936bff35a13c311": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "AlliedTravelCareers",
@@ -80068,6 +80290,31 @@
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
    "url": "https://www.adzuna.com/land/ad/5983761235?se=FENnezL18RGBrfxuD8kt6Q&utm_medium=api&utm_source=23a30878&v=910EED397641755EDF124D4042A88A7214DFB390"
+  },
+  "9aa7bf09b839293f": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Corona",
+   "company": "UHS",
+   "description": "Responsibilities\n\nCome Join the Team!\n\nNuclear Medicine Technician (Med Tech) position\n\nThis is a per diem position located at Corona Regional Medical Center in Corona, CA\n\nReporting to the Director of Diagnostic Imaging this positions operates all nuclear equipment leading to the diagnosis of designated portions of the body as ordered by physician. The technologist then instructs the patient of all nuclear medicine procedures, protocols, as well as preps. The technologist is responsible for proper computer operation and computer knowledge, use of gamma and SPEC T software, and provides the best patient care possible to enhance quality and professionalism in their tasks.\n\nThe tradition of ca…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "9aa7bf09b839293f",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.878774199999995,
+   "location_raw": "Corona, California",
+   "location_tier": 1,
+   "longitude": -117.5760323,
+   "posted_at": "2026-11-26T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 33,
+   "source": "jsearch",
+   "source_job_id": "d25EYm5qZnAyLWhTbjNyNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEZHWm1ScFpXZHZhVUZaTUdOWWNHMHhNazluUzNad2NYQnRlRlZJVWtoa09HSXhhRXh4YTJGV1IzVXlSa056Wm0xVE1sOTBTVkp1YUUxa1NVaG5kbG8yVnpkU2JXMUtkbGxQZWpoRlJYVjNObWQyYmxCellYWlNhaTB6ZFVOemMzTlllWEJFVjBnMlJFWkRWRGRNWjFCTE1qaHlOeTFRV25sZmMyMVVZMjFQWTFCSGMyb1NGMGhLVVhOaE9GaEhUM0poU0hkaWExQjFPVjgyTWtGUkdpSkJTRTR3UlRkSWMwczJTbVZVVkV0WVJHOWxOMWhmTXpnelYybHNibGQ2TlhKQjpiMGMyOTU1MQ",
+   "state": "CA",
+   "tags": [
+    "per-diem"
+   ],
+   "title": "Nuclear Medicine Technologist - Per Diem",
+   "url": "https://www.ziprecruiter.com/c/universal-health-services/Job/Nuclear-Medicine-Technologist-Per-Diem/-in-Corona,CA?jid=3cf4684eedd82832"
   },
   "9aaaf5ce7eee3e87": {
    "active": false,
@@ -85513,7 +85760,7 @@
    "description": "   **** Thank you for your interest.      Please note, the purpose of this posting is to recruit for on-going and future positions ****         Nuclear Medicine Technologist I/II - Nuclear Medicine/Molecular Imaging             Join the transformative team at      City of Hope     , where we're changing lives and making a real difference in the fight against cancer, diabetes, and other life-threatening illnesses.     City of Hope’s growing national system includes its Los Angeles campus, a network of clinical care locations across Southern California, a new cancer center in Orange County, California, and treatment facilities in Atlanta, Chicago and Phoenix.     Our dedicated and compassionat…",
    "first_seen": "2026-11-05T03:36:26Z",
    "key": "a4eb21c98154c290",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Corona, CA",
    "location_tier": 1,
@@ -88506,6 +88753,31 @@
    "title": "Nuclear Medicine Technologist PRN - Now Hiring",
    "url": "https://www.snagajob.com/jobs/1270561921"
   },
+  "aae26ad3aa5bb44d": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Duarte",
+   "company": "City of Hope",
+   "description": "Nuclear Medicine Technologist IMolecular Imaging Technologist I (Nuclear Medicine Technologist) - Radiation Oncology (Per Diem) Join the transformative team at City of Hope, where we're changing lives and making a real difference in the fight against cancer, diabetes, and other life-threatening illnesses. City of Hope's growing national system includes its Los Angeles campus, a network of clinical care locations across Southern California, a new cancer center in Orange County, California, and treatment facilities in Atlanta, Chicago and Phoenix. Our dedicated and compassionate employees are driven by a common mission: To deliver the cures of tomorrow to the people who need them today.\n\nThe D…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "aae26ad3aa5bb44d",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 34.1395437,
+   "location_raw": "Duarte, California",
+   "location_tier": 2,
+   "longitude": -117.97752039999999,
+   "posted_at": "2026-12-12T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 40,
+   "source": "jsearch",
+   "source_job_id": "VklFay13NV9jbzByekhEbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEUwYW1KTFgybzFXVmQ1YUhScFVFVnpiV1ptV1V0a05VUlpaM1pGYTJ0alNuUTBPRVY2YTAxeU9VOUxWR2hEVUhSRVkxOUtSMUZuVmsxTVFTMTZRakJ5YUZSS2VGUXhXbkU1U1ZnemJqQnZOMnB3U3pnd2QydGFlRFZaYWtSQlEzRlRkVEkzVUhZelgwdEhZMjFJWTJwWU5qUmlTRUkzV0hsNlNtTXRRWFo0UVZKUWFqVVNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkSWFFZGZhbXMyTTBwZlVHbEhRMng2WDB0c1ZVVnFPVTA1WVd4bjphNjQ5N2FhNw",
+   "state": "CA",
+   "tags": [
+    "per-diem"
+   ],
+   "title": "Nuclear Medicine Technologist - Temporary Full Time",
+   "url": "https://bebee.com/us/jobs/nuclear-medicine-technologist-temporary-full-time-city-of-hope-duarte-ca--jooble-1274159921173752341"
+  },
   "aae5cd825a813ef2": {
    "active": false,
    "category": "hospital-other",
@@ -90673,7 +90945,7 @@
    "url": "https://www.learn4good.com/jobs/santa-ana/california/healthcare/5704678160/e/"
   },
   "af045feaf961ffde": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "AlliedTravelCareers",
@@ -90958,7 +91230,7 @@
    "url": "https://us.jobrapido.com/jobpreview/6273418002792710144"
   },
   "af8e1a726bd9bbe4": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": "Colton",
    "company": "Aya Healthcare",
@@ -91080,7 +91352,7 @@
    "description": "JOB SUMMARY : Under the direction of the Radiology Medical Director, the PET/CT technologist: Administers radioactive material to patients for diagnostic, therapeutic or research purposes & operates a positron emission technology (PET) and a computerized tomography scanner (CT) at the request of and for interpretation by a licensed independent practitioner. Ensures services are performed in a safe environment in accordance with established guidelines and regulatory requirements. Serves as part …",
    "first_seen": "2026-11-18T22:14:08Z",
    "key": "afc8ae30951ecce9",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.137505,
    "location_raw": "South Pasadena, Los Angeles County",
    "location_tier": 2,
@@ -92463,7 +92735,7 @@
    "url": "https://www.adzuna.com/land/ad/5860936708?se=lmhEmxGk8RGEeLI7Dotn4Q&utm_medium=api&utm_source=23a30878&v=DE559A0507DC2BE4A5168F6F3889F73F68C54A08"
   },
   "b2661e7d6fc15a1b": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Duarte",
    "company": "City of Hope",
@@ -93017,6 +93289,29 @@
    "tags": [],
    "title": "Travel Nuclear Medicine Tech - Make $3,162 - $3,357/week",
    "url": "https://www.linkedin.com/jobs/view/travel-nuclear-medicine-tech-make-%243-162-%243-357-week-at-aya-healthcare-4501572864"
+  },
+  "b3b8c7de27fb9dc6": {
+   "active": true,
+   "category": "outpatient-nm",
+   "city": "Chino",
+   "company": "PIH Health",
+   "description": "Performs nuclear medicine and PET exams maintaining maximal patient safety and comfort. Exams include all parts of the vasculature structures and organ systems.\n\nPIH Health is a nonprofit, regional healthcare network that serves approximately 3 million residents in the Los Angeles County, Orange County and San Gabriel Valley region. The fully integrated network is comprised of PIH Health Downey Hospital, PIH Health Good Samaritan Hospital, PIH Health Whittier Hospital, 37 outpatient medical office buildings, a multispecialty medical (physician) group, home healthcare services and hospice care, as well as heart, cancer, digestive health, orthopedics, women’s health, urgent care and emergency …",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "b3b8c7de27fb9dc6",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 34.0136813,
+   "location_raw": "Chino, California",
+   "location_tier": 1,
+   "longitude": -117.6905621,
+   "posted_at": "2026-12-07T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 75,
+   "source": "jsearch",
+   "source_job_id": "d0pjeFBGNE50ekRnWW5hSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2xRVG1adlRVUTNaVGcwYkY5WFgyMW5ObUp3ZDFWbGVXMUxkak54Ymt0SVVXUXlja0ZoY1RGYVQyUmtRMDFmTmpJM1RIVnpSQzF0Y0dKWVVIa3dla1ZqVUhwQ1IzTnRZMmhyUkhFd1dDMXdXa2RvY1VzNVozcEZYelZKTkRsTE5VcHlPRlZuY1dKcWFHMUtUVEF0ZUZWS00zRkhVWFZmYldOYVUwWjFkRGxEYkc5SFJHb1NGMGR3VVhOaExWOWhVRXB4YTJ0a1ZWQTBUVWhYTmxGSkdpSkJTRTR3UlRkR1NuaFRPR3hPYURKMFIyRlNPRjlRVFY4eVpWRXdNalp3Vm05Qjo4ZmRkMDlkOQ",
+   "state": "CA",
+   "tags": [],
+   "title": "Nuclear Medicine Technologist",
+   "url": "https://oncologyvoicenetwork.com/jobs/nuclear-medicine-technologist-1749"
   },
   "b3bbeeec3b4fa112": {
    "active": false,
@@ -96734,7 +97029,7 @@
    "description": "    Nuclear Medicine Technologist I/II (Molecular Imaging Technologist II) - Radiology/PET/CT   (4x10 schedule)           Join the transformative team at      City of Hope     ,     where we're changing lives and making a real difference in the fight against cancer, diabetes, and other life-threatening illnesses.     City of Hope’s growing national system includes its Los Angeles campus, a network of clinical care locations across Southern California, a new cancer center in Orange County, California, and treatment facilities in Atlanta, Chicago and Phoenix.     our dedicated and compassionate employees are driven by a common mission:     To deliver the cures of tomorrow to the people who nee…",
    "first_seen": "2026-10-27T02:15:37Z",
    "key": "b9806d776ec80337",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": null,
    "location_raw": "Irvine, CA",
    "location_tier": 1,
@@ -99311,7 +99606,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Coast Medical Service Pay: $2,013 per week Shift Information: 3 days x 8 hours Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position AlliedTravelCareers is working with Coast Medical Service to find a qualified Nuclear Medicine Tech in Los Angeles, California, 90095! Coast Medical Service is a nationwide travel nursing & allied healthcare staffing agency dedicated to providing an elite traveler experience for the experienced…",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "beeb27ab8fe81c93",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -100043,7 +100338,7 @@
    "description": "Job Description \\n Tidepoint Healthcare Staffing Allied is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n Job Opportunities \\n Travel Nuclear Medicine Technologist - \\n Tidepoint Healthcare Staffing is hiring…",
    "first_seen": "2026-12-16T07:07:08Z",
    "key": "c058b82b060faab6",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -100056,7 +100351,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6005710548?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=5687137F541DE72BAD4F26BAA50A664128E51A22"
+   "url": "https://www.adzuna.com/land/ad/6005710548?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=5687137F541DE72BAD4F26BAA50A664128E51A22"
   },
   "c06e888ff3670176": {
    "active": false,
@@ -100381,7 +100676,7 @@
    "description": "Make up to $147,000/yr on this permanent, direct-hire hospital role, plus up to $12,000 sign-on bonus (exact pay scale and bonus terms confirmed on your call). Nuclear Medicine Technologist (Days) SUMMARY We're hiring a permanent, full-time Nuclear Medicine Technologist on days for a hospital client. If you're an experienced nuclear medicine tech (NMT, CNMT) ready for a stable, long-term role, we'd like to talk. This is a direct-hire position on the hospital's own staff. JNM Recruiting is helpi…",
    "first_seen": "2026-12-19T18:47:23Z",
    "key": "c122ec135c0b8d8a",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07029,
    "location_raw": "Bloomington, San Bernardino County",
    "location_tier": 1,
@@ -100906,6 +101201,29 @@
    "tags": [],
    "title": "Part-Time Nuclear Medicine Tech — Diagnostic Imaging Specialist",
    "url": "https://bebee.com/us/jobs/part-time-nuclear-medicine-tech-diagnostic-imaging-specialist-universal-health-services-corona--pureheal-29125_EB247144606DB55FA934C9E69DF67B18"
+  },
+  "c1edc102521f2cf3": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Newport Beach",
+   "company": "Hoag",
+   "description": "Position: Nuclear Medicine Technologist I: Start Your Imaging Career\n\nHoag Memorial Hospital Presbyterian is seeking a Nuclear Medicine Technologist to perform routine nuclear medicine procedures under supervision. The role includes educating patients, administering radiopharmaceuticals, and ensuring accurate imaging with proper post-procedure instructions.\n\nRequirements include an accredited nuclear medicine program graduate and at least 1 year of experience. State license and ARRT-N or NMTCB-CNMT certification are preferred, with potential call responsibilities.\n\nWe are seeking a motivated Nuclear Medicine Technologist I:\nStart Your Imaging Career to join Hoag in Newport Beach, CA, United …",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "c1edc102521f2cf3",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.6099342,
+   "location_raw": "Newport Beach, California",
+   "location_tier": 1,
+   "longitude": -117.87264689999999,
+   "posted_at": "2026-12-08T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 55,
+   "source": "jsearch",
+   "source_job_id": "cXUxaHhQem42RXFjN0pvX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFJqYVhKWE5XWXRXVEkwUm1KS1VEQldWRzV6YTJSM1dUQkhZVU10U21oTk1ucE5WWGN4WWtvM1VrUndMVGMwYVY4MWMxRTVTVWN0Y25kMVUwMU5TMEU0TVRWVGQzTjJkbXRTTkhWVWNGVkpORGxwWDFOU2MxSlRSREZHWjE5d0xXOXVRbkZ6UkMxMlJIUnpWelY2Y1hGcU5VcDNOMDkxYkU5WmRqUXRVbGxDT1RaUU56Y1NGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkRlltaFpZVTFsYW5SSmVVbEtjMVpZY0ZWNWRqSTNUbk41ZFhKQjo2MTFjNmI2MQ",
+   "state": "CA",
+   "tags": [],
+   "title": "Nuclear Medicine Technologist : Imaging Career",
+   "url": "https://www.learn4good.com/jobs/newport-beach/california/healthcare/5716283930/e/"
   },
   "c1fa05be385e7dc9": {
    "active": false,
@@ -102113,7 +102431,7 @@
    "url": "https://www.adzuna.com/details/5910414403?utm_medium=api&utm_source=23a30878"
   },
   "c458fd1ed8704157": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Irvine",
    "company": "UCI group",
@@ -105548,7 +105866,7 @@
    "description": "Job Description \\n Anders Group is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/25/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n Anders Group Job ID 1442427. Pay package is based on 8 hour shifts and 40 hours per week (subject to confirmation) with tax-fre…",
    "first_seen": "2026-12-19T02:31:30Z",
    "key": "caaa5a7af6fdd8d7",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -105561,7 +105879,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6010328120?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=D9D4548453CEEEDF28AF4A57BF2C74CFAF7AEB3D"
+   "url": "https://www.adzuna.com/land/ad/6010328120?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=D9D4548453CEEEDF28AF4A57BF2C74CFAF7AEB3D"
   },
   "caab371521f96c71": {
    "active": false,
@@ -107648,7 +107966,7 @@
    "url": "https://jobs.uhsinc.com/careers-home/jobs/348889?lang=en-us"
   },
   "ceede0936371d6db": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Irvine",
    "company": "University of California Irvine",
@@ -110429,7 +110747,7 @@
    "description": "Job Description Job Description Position: Nuclear Medicine Technologist Location: 959 South Coast Drive, Suite 100, Costa Mesa, CA 92626 Pay Range: $70.00–$80.00 per hour Work Setting: On-site Schedule: Monday–Friday Key Responsibilities: Perform nuclear medicine procedures independently in a fast-paced, high-volume clinical environment. Prepare patients for nuclear medicine examinations and administer appropriate radiopharmaceutical doses. Perform brain SPECT imaging procedures. Conduct daily …",
    "first_seen": "2026-12-14T05:14:35Z",
    "key": "d48e58a63ec94190",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 33.683414,
    "location_raw": "Costa Mesa, Orange County",
    "location_tier": 1,
@@ -110444,7 +110762,7 @@
     "SPECT"
    ],
    "title": "Nuclear Medicine Technologist Permanent Position",
-   "url": "https://www.adzuna.com/land/ad/6003131052?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=B0DC5EC7202EA00F5296850FA633117FCA751C8C"
+   "url": "https://www.adzuna.com/land/ad/6003131052?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=B0DC5EC7202EA00F5296850FA633117FCA751C8C"
   },
   "d48f657a2a692ecb": {
    "active": false,
@@ -111838,7 +112156,7 @@
    "description": "Position: Travel PRN Nuclear Medicine Technologist Pay: up to $608 – $704 daily gross per shift; equivalent to $76.00-$88.00 /hr Location: Victorville, Ca Department: Nuclear Medicine Shifts Available: Days Assignment Length: 12 weeks Premiere Healthcare Staffing is here to help you on your career journey! We place talented candidates with our partner healthcare facilities with the shared goal of providing exceptional, compassionate care. Paid Weekly Award-winning hospital partners across the n…",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "d77d87c7241d9554",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.41853,
    "location_raw": "Hesperia, San Bernardino County",
    "location_tier": 0,
@@ -114117,6 +114435,29 @@
    ],
    "title": "Nuclear Medicine Technologist I​/II – Oncology Imaging & PET​/CT",
    "url": "https://www.learn4good.com/jobs/corona/california/healthcare/5628444735/e/"
+  },
+  "dc00c2845406233e": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Corona",
+   "company": "Riveredge Hospital",
+   "description": "Reporting to the Director of Diagnostic Imaging, this position operates all nuclear equipment leading to the diagnosis of designated portions of the body as ordered by physician. The technologist then instructs the patient of all nuclear medicine procedures, protocols, as well as preps. The technologist is responsible for proper computer operation and computer knowledge, use of gamma and SPEC T software, and provides the best patient care possible to enhance quality and professionalism in their tasks.\n\nCorona Regional Medical Center® began in 1965, with the founding of Corona Community Hospital. Since that time the hospital has changed to meet the needs of the rapidly growing community. Coro…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "dc00c2845406233e",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.878774199999995,
+   "location_raw": "Corona, California",
+   "location_tier": 1,
+   "longitude": -117.5760323,
+   "posted_at": "2026-12-15T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 41,
+   "source": "jsearch",
+   "source_job_id": "WkJXVUZsQVlsanl3b0ZFRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbTlGUjNwUkxUSnZWSE40T0ZOWWFFc3dWbWhmTUdwS2NuaG5XR010ZEVWSU1WaElTM0EyVUVsWFRuSnNTa1ZEUW5rMldrVk5NVFJZZDNCVWJYQnljRmR0WjBzd1JuVnVVeTExV0c1UGIwazRMV2hIWW0xa1ZtWk9ibWN6YlcxblptOWhNaTFpYUMxek5YVjBYM296WmxGUVpGRXlhSGcyTTJGRVJ6TjJUMGRDVjFsMmRXNFNGMGhLVVhOaE9GaEhUM0poU0hkaWExQjFPVjgyTWtGUkdpSkJTRTR3UlRkSVpEQnhibEJVTTFwcVpXZHhNemMwTFhoU1NIVXplbVpuYUVkQjphMTE4MTdhOA",
+   "state": "CA",
+   "tags": [],
+   "title": "Nuclear Medicine Technologist - Full-time",
+   "url": "https://talents.vaia.com/companies/riveredge-hospital/corona/nuclear-medicine-technologist-full-time-281748262/"
   },
   "dc1311c34f266bbe": {
    "active": false,
@@ -116934,7 +117275,7 @@
    "url": "https://www.learn4good.com/jobs/anaheim/california/healthcare/5705185994/e/"
   },
   "e0e3e6b22863b8ec": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Newport Beach",
    "company": "Hoag",
@@ -119081,7 +119422,7 @@
    "url": "https://us.trabajo.org/job-2283-1cd7b6b1feef5ee871aa87d1ceb9a638"
   },
   "e5031d8906187aa3": {
-   "active": true,
+   "active": false,
    "category": "outpatient-pet",
    "city": "Anaheim",
    "company": "Akumin Inc.",
@@ -119572,7 +119913,7 @@
    "description": "Job Description \\n ALOIS Healthcare is seeking a travel Nuclear Medicine Technologist for a travel job in Santa Monica, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/11/2027 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n Nuclear medicine technologists perform tests for diagnosis and medical research. They prepare and give small doses of radi…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "e616a2e7bf3e8fd9",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.03135,
    "location_raw": "Fairmont, Los Angeles County",
    "location_tier": 0,
@@ -119585,7 +119926,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001781541?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=96634F37B2142D4DBBB8968BDE317AACCDB123F9"
+   "url": "https://www.adzuna.com/land/ad/6001781541?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=96634F37B2142D4DBBB8968BDE317AACCDB123F9"
   },
   "e618639e8d90380e": {
    "active": false,
@@ -120049,7 +120390,7 @@
    "description": "Job Description \\n Assured Nursing is seeking a travel Nuclear Medicine Technologist for a travel job in Los Angeles, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 01/25/2027 \\n Duration: 13 weeks \\n 24 hours per week \\n Shift: 8 hours, days \\n Employment Type: Travel \\n \\n Assured Nursing Job ID 39212795. Pay package is based on 8 hour shifts and 24.0 hours per week (subject to confirmation) wit…",
    "first_seen": "2026-12-19T02:31:30Z",
    "key": "e6fbfef2a256f6d1",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.0414,
    "location_raw": "Textile Finance, Los Angeles County",
    "location_tier": 2,
@@ -120062,7 +120403,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6010324712?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=2A70F0F017BFF59055ADF7D48DBBA51604BF7565"
+   "url": "https://www.adzuna.com/land/ad/6010324712?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=2A70F0F017BFF59055ADF7D48DBBA51604BF7565"
   },
   "e703afac10e040f5": {
    "active": false,
@@ -120882,7 +121223,7 @@
    "description": "Description Coordinates the technical activities of the Nuclear Medicine Department, providing technical expertise for Technologists under the general supervision of the Radiologists. Core Competencies Demonstrates mastery of all technical aspects within guidelines of the Technologist I & II. Displays flexibility, team spirit, compassion, respect, politeness and accountability when dealing with customers. Complies with organization-wide and department specific policies and procedures, including…",
    "first_seen": "2026-12-17T19:25:04Z",
    "key": "e8e97cd08cdb81c8",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 33.829187,
    "location_raw": "Torrance, Los Angeles County",
    "location_tier": 2,
@@ -121477,7 +121818,7 @@
    "url": "https://jooble.org/jdp/8216061195800190056"
   },
   "e9c600b338e4d7ba": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": "Corona",
    "company": "UHS",
@@ -122625,6 +122966,29 @@
    "tags": [],
    "title": "Radiology - Nuclear Medicine Tech",
    "url": "https://www.adzuna.com/details/5917124253?utm_medium=api&utm_source=23a30878"
+  },
+  "ebfb0d7a87699ee5": {
+   "active": true,
+   "category": "hospital-other",
+   "city": "Santa Ana",
+   "company": "DataAnnotation",
+   "description": "We’re looking for an experienced Radiologist to help train AI models. You’ll measure how well frontier models interpret medical images, check their reasoning, and help raise the quality of each new version.\n\nThis is a new and growing area: teaching AI to read diagnostic images, such as chest X-rays, ultrasounds, and nuclear medicine scans, the way a skilled radiologist would. The role is open to both radiologists and imaging technologists. Your reads, impressions, and written rationale become the signal that shapes the next generation of imaging AI.\nWhat you’ll actually do\n• Review de-identified studies (chest X-rays, ultrasounds, nuclear medicine scans) alongside their clinical context.\n• W…",
+   "first_seen": "2026-12-24T03:40:14Z",
+   "key": "ebfb0d7a87699ee5",
+   "last_seen": "2026-12-24T03:40:14Z",
+   "latitude": 33.7454725,
+   "location_raw": "Santa Ana, California",
+   "location_tier": 1,
+   "longitude": -117.86765299999999,
+   "posted_at": "2026-12-06T00:00:00.000Z",
+   "salary_raw": "",
+   "score": 55,
+   "source": "jsearch",
+   "source_job_id": "UnJySG1HaldMeG5tejYwS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3RETW1oclVGQlJjV2t6WDFOcFF6UnBaV2hIU25jeE1UaHBUMHhPVUdSVFIxOHdNM2R3ZFZKNlF6TXhhME55UVVwTFgzUjFaUzF6T0VVMWJVWjZiSEpXYWtGMmRITnhaR1p5VGpWMGMxWTJNRGRFY1dkQkxUSnRkMnBoZVVWZllXWlZWRU4wYjBRM2FtOHpkR04wVTJkclRFNUlNa0ZJU0hSalV6UnpkUzE0VVVaMlpGTVNGMTl3VFhOaE5qTTBUMDkyY2pWT2IxQXpaSEpSTWtGdkdpSkJTRTR3UlRkRlMwTnRXVkZOVWtocmRYUTRjVTA0U1hJNVVYWXpTWEJTVFhsUjpmNGU1NGQyOA",
+   "state": "CA",
+   "tags": [],
+   "title": "Nuclear Medicine Technologist - AI Trainer",
+   "url": "https://www.learn4good.com/jobs/santa-ana/california/healthcare/5704713593/e/"
   },
   "ebfb6bd1413a56f2": {
    "active": false,
@@ -125721,7 +126085,7 @@
    "url": "https://www.vivian.com/job/2398-j97b3pd0zg5ymc4d341qqbq36x8crcze/#algflw=SEO%20Page%20-%20Main%20Results&"
   },
   "f301b341ef925412": {
-   "active": true,
+   "active": false,
    "category": "travel",
    "city": null,
    "company": "Providence Saint John's Health Center",
@@ -127433,7 +127797,7 @@
    "url": "https://trabajos.univision.com/job/23-14660_4DBDC644743AAC8EC67028A44B9E7B0A"
   },
   "f631e9bc24b3b712": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": null,
    "company": "Next Move Healthcare",
@@ -127516,7 +127880,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Focus Staff Pay: $2,906 to $2,966 per week Shift Information: Days - 3 days Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position We currently have a client in Los Angeles, CA looking for a Nuclear Medicine Technologst (Traveling Nuc Med)! Focus Staff is seeking a traveling Certified Nuclear Medicine, who will Independently perform all phases of diagnostic nuclear medicine using technical knowledge and good judgment to provi…",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "f666ed294938e34f",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -129292,7 +129656,7 @@
    "description": "Job Description \\n Aequor Allied is seeking a travel Nuclear Medicine Technologist for a travel job in Colton, California. Job Description & Requirements\\n \\n Specialty: Nuclear Medicine Technologist \\n Discipline: Allied Health Professional \\n Start Date: 12/28/2026 \\n Duration: 13 weeks \\n 40 hours per week \\n Shift: 8 hours \\n Employment Type: Travel \\n \\n Aequor Allied Job ID 1880906. Pay package is based on 8 hour shifts and 40.0 hours per week (subject to confirmation) with tax-free stipe…",
    "first_seen": "2026-12-13T05:42:20Z",
    "key": "fa044ab0d4968bb3",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.066707,
    "location_raw": "Colton, San Bernardino County",
    "location_tier": 2,
@@ -129305,7 +129669,7 @@
    "state": null,
    "tags": [],
    "title": "Travel Nuclear Medicine Technologist",
-   "url": "https://www.adzuna.com/land/ad/6001756875?se=6FcxDA3_8RGC2OGwFS5mVA&utm_medium=api&utm_source=23a30878&v=AD3EDDA7688C1F03C945C020AB42D3F03061CB20"
+   "url": "https://www.adzuna.com/land/ad/6001756875?se=PkmXnUv_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=23a30878&v=AD3EDDA7688C1F03C945C020AB42D3F03061CB20"
   },
   "fa07a7991abee766": {
    "active": false,
@@ -131215,7 +131579,7 @@
    "url": "https://www.adzuna.com/details/5923339112?utm_medium=api&utm_source=23a30878"
   },
   "fddb8d23176d5143": {
-   "active": true,
+   "active": false,
    "category": "hospital-other",
    "city": null,
    "company": "Precision Scans INC",
@@ -132375,7 +132739,7 @@
    "description": "Nuclear Medicine Tech Location: Los Angeles, CA Agency: Coast Medical Service Pay: $2,013 per week Shift Information: 3 days x 8 hours Contract Duration: 13 Weeks Start Date: 1/25/2027 About the Position Coast Medical Service is a nationwide travel nursing & allied healthcare staffing agency dedicated to providing an elite traveler experience for the experienced or first-time traveler. Coast is featured on Blue Pipes' 2023 Best Travel Agencies and named a 2022 Top Rated Healthcare Staffing Firm…",
    "first_seen": "2026-12-16T22:17:35Z",
    "key": "ffe36ff881d29f2e",
-   "last_seen": "2026-12-23T20:11:45Z",
+   "last_seen": "2026-12-24T03:40:14Z",
    "latitude": 34.07025,
    "location_raw": "Village, Los Angeles County",
    "location_tier": 0,
@@ -132440,40 +132804,25 @@
   }
  },
  "misses": {
-  "01671bd1118b5d77": 1,
-  "0d2dfc6ae54bb006": 1,
-  "1631e48ce8d6a453": 1,
-  "172d6773a043e806": 1,
-  "19ef1aeb654a3db7": 1,
-  "1c3ba1389d00293f": 1,
-  "1cdee0a3d387df57": 1,
-  "1e06deeade0acf55": 1,
-  "22eeaa5ed6f180c0": 1,
-  "3be308eadb1b3283": 1,
-  "4144d6f0be1d78e7": 1,
-  "419461359f85346a": 1,
-  "5ca1c3344fe842c8": 1,
-  "5e5b489b7883740f": 1,
-  "60a8728ddf4e52cf": 1,
-  "68ae3e1ea50113b2": 1,
-  "6a527efef6187afd": 1,
-  "6c730524038000fd": 1,
-  "75aac652ebfec43a": 1,
-  "76048c17241bc97d": 1,
-  "7fdf76134b11bcef": 1,
-  "952984465b83e197": 1,
-  "9936bff35a13c311": 1,
-  "af045feaf961ffde": 1,
-  "af8e1a726bd9bbe4": 1,
-  "b2661e7d6fc15a1b": 1,
-  "c458fd1ed8704157": 1,
-  "ceede0936371d6db": 1,
-  "e0e3e6b22863b8ec": 1,
-  "e5031d8906187aa3": 1,
-  "e9c600b338e4d7ba": 1,
-  "f301b341ef925412": 1,
-  "f631e9bc24b3b712": 1,
-  "fddb8d23176d5143": 1
+  "0045920ab845172f": 1,
+  "239b8970c842bf28": 1,
+  "25abf0526e339f9e": 1,
+  "2fce8478c7e21bed": 1,
+  "37e827a03f45665b": 1,
+  "391e11f071dd2481": 1,
+  "40372466a5f0a883": 1,
+  "739b8874c822ddcf": 1,
+  "74708bb755682e0f": 1,
+  "761dd81513bf1283": 1,
+  "872d63329ba734c6": 1,
+  "ae20fc496fae32d0": 1,
+  "ba8d26ca2f92dc03": 1,
+  "c236c996a6b94ef1": 1,
+  "d559196522189a01": 1,
+  "e0687a8a81cfdfed": 1,
+  "eba2d78a72da7b4e": 1,
+  "f52ab2ae6c89f7b4": 1,
+  "f877ebe8c7cf36bf": 1
  },
- "updated": "2026-12-23T20:11:45Z"
+ "updated": "2026-12-24T03:40:14Z"
 }
