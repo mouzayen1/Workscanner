@@ -1,4 +1,4 @@
-### 14 new position(s) found — 2026-12-27
+### 13 new position(s) found — 2026-12-28
 
 
 #### Outpatient PET/CT (1)
@@ -13,8 +13,10 @@
 - **[Nuclear Med Technologist, Full Time, 32 Hours, Days](https://oncologyvoicenetwork.com/jobs/nuclear-med-technologist-full-time-32-hours-days-23)** — PIH Health  
   Orange, California · score 75
 
-#### Hospital / Other (10)
+#### Hospital / Other (9)
 
+- **[Nuclear Medicine Technologist – PET​/CT Specialist](https://www.learn4good.com/jobs/irvine/california/healthcare/5760003441/e/)** — Akumin  
+  Irvine, California · `PET` · score 80
 - **[Nuclear Medicine Tech II - PET​/CT Cross-Training; Part-Time](https://www.learn4good.com/jobs/irvine/california/healthcare/5716239916/e/)** — Hoag  
   Irvine, California · `PET` · score 80
 - **[Nuclear Medicine Technologist PRN - Now Hiring](https://www.snagajob.com/jobs/1270561921)** — Riverside Community Hospital  
@@ -23,14 +25,10 @@
   Anaheim, California · `good-schedule` · score 60
 - **[Nuclear Medicine Tech — Sign-On Bonus](https://us.trabajo.org/job-2283-734245e200d4679bf06f4ddfd694b328)** — 77 consultants  
   Orange, California · score 55
-- **[Nuclear Medicine Technologist - AI Trainer](https://www.learn4good.com/jobs/santa-ana/california/healthcare/5704713593/e/)** — DataAnnotation  
-  Santa Ana, California · score 55
+- **[Nuclear Medicine Technologist - Nuclear](https://providence.jobs/orange-ca/nuclear-medicine-technologist-nuclear/1718896E820C4C6A85A96DC322647FE4/job/)** — Providence  
+  Orange, California · `good-schedule` `per-diem` · score 52
 - **[Nuclear Medicine Technologist - Nuclear](https://bebee.com/us/jobs/nuclear-medicine-technologist-nuclear-providence-health-services-irvine-california-92604--t7xk-1051677043)** — Providence Health & Services  
   Irvine, California · `good-schedule` `per-diem` · score 52
-- **[Nuclear Medicine Technologist (NMT)](https://www.adzuna.com/details/6022846882?utm_medium=api&utm_source=23a30878)** — Prime Healthcare  
-  Lynwood, Los Angeles County · $137,838–$137,838/yr · score 48
-- **[Tech - Nuclear Med Tech](https://www.adzuna.com/details/6022482693?utm_medium=api&utm_source=23a30878)** — California Hospital Medical Center  
-  Del Valle Finance, Los Angeles County · $49,920–$49,920/yr · score 48
 - **[PD Nuclear Medicine Technologist - Nuclear Medicine OP Irvine - Variable Shift](https://main.hercjobs.org/jobs/22791006/pd-nuclear-medicine-technologist-nuclear-medicine-op-irvine-variable-shift)** — University of California Irvine  
   Irvine, California · `SPECT` · score 41
 - **[Nuclear Medicine Technologist - Full-time](https://talents.vaia.com/companies/riveredge-hospital/corona/nuclear-medicine-technologist-full-time-281748262/)** — Riveredge Hospital  
@@ -41,7 +39,7 @@
 - **[Local Contract Nuclear Medicine Technologist](https://www.learn4good.com/jobs/anaheim/california/healthcare/5756495495/e/)** — MedPro Healthcare Staffing  
   Anaheim, California · score 55
 
-**Still open (not new, still apply-able):** 56 permanent (8 outpatient PET/CT) · 41 travel — see the dashboard.
+**Still open (not new, still apply-able):** 54 permanent (8 outpatient PET/CT) · 36 travel — see the dashboard.
 
 > ⚠️ **Coverage gap:** jooble, usajobs are switched off (no API key configured), so postings that only appear on Indeed/Google Jobs — e.g. small doctor-office jobs — are NOT being scanned. Fix: README → 'add 2 free API keys'.
 
